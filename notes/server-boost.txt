@@ -1,0 +1,19 @@
+To reach Level 3 Server Boost status, your server needs a specific number of total boosts from its members.
+
+1. Requirements for Level 3
+
+• Number of Boosts: Your server must maintain a total of 14 active boosts from its community members.
+• Cost: Individual boosts cost $4.99/month (or $3.49/month if you have an active Nitro subscription). Two free boosts are included with a full Discord Nitro subscription.
+
+2. How to Boost a Server (Steps for Members/Admins)
+
+You or your server members can buy and apply boosts by following these steps:
+1. Open Discord and go to the server you want to boost.
+2. Click the Server Name at the top left of the screen to open the dropdown menu.
+3. Click on Server Boost.
+4. A screen will pop up showing the server's current Level. Click Boost This Server.
+5. Select the number of boosts you want to give.
+6. Confirm your payment details and finalize the purchase.
+Once the combined total of boosts from everyone in the server hits 14, Level 3 perks—including your Custom Invite Link—will unlock instantly.
+Would you like a breakdown of the other perks that unlock at Level 3, or do you need help transferring a boost from another server?
+Copying...
