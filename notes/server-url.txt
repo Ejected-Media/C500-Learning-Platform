@@ -1,0 +1,23 @@
+To set up a custom invite link (vanity URL like discord.gg/yourserver) or a customized invite with specific expiration times and use limits, follow the steps below according to your needs.
+
+1. Custom Vanity URL (Level 3 Server Boost Required)
+
+To get a permanent, branded URL such as discord.gg/customname, your server must reach Level 3 Server Boost status. [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+1. Open your Discord server and click the server name at the top. [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+2. Select Server Settings. [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+3. Click on Boost Perks (or look for the Custom Invite Link section). [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+4. Enter your desired text (up to 25 characters using lowercase letters, numbers, and dashes). [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+5. Click Save Changes.
+	• Note: You must have at least one text channel with the View Channel permission enabled for the @everyone role, or the custom link will not work. [1] (https://support.discord.com/hc/en-us/articles/115001542132-Custom-Invite-Link)
+
+2. Customized Temporary or Limited Invite Links (Any Server)
+
+If you want to create a standard invite link that expires after a certain time or limits how many people can join, you do not need server boosts.
+1. Open your server and click the server name or click Invite People. [1] (https://www.iorad.com/player/2144426/Discord---How-to-create-a-custom-invite-link-for-your-server)
+2. Click Edit invite link (the gear icon or link settings option in the invite window). [1] (https://support.discord.com/hc/en-us/articles/208866998-Invites-101), [2] (https://www.iorad.com/player/2144426/Discord---How-to-create-a-custom-invite-link-for-your-server)
+3. Adjust your settings:
+	• Expire After: Choose how long the link stays active (e.g., 30 minutes, 1 day, or Never).
+	• Max Number of Uses: Set a limit or choose "No limit".
+	• Grant temporary membership: Enable this if you want members to be automatically kicked when they disconnect unless assigned a role. [1] (https://www.quora.com/How-do-you-create-a-custom-invite-link-on-Discord), [2] (https://support.discord.com/hc/en-us/articles/208866998-Invites-101)
+4. Click Generate a New Link and copy it to share. [1] (https://support.discord.com/hc/en-us/articles/208866998-Invites-101), [2] (https://www.iorad.com/player/2144426/Discord---How-to-create-a-custom-invite-link-for-your-server)
+If you meant a custom invite background image or need help troubleshooting a specific error code, let me know!
